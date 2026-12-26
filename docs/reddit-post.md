@@ -2,7 +2,7 @@
 
 Post by hand from the AQ account once the code is public and has been run for real for a while. Read each subreddit's self-promotion rules first. r/selfhosted and r/macmini are worth checking. Attach a screenshot of the demo, never of real messages.
 
-**Title:** I built a DIY honey-do bot for a spare Mac mini: it turns my partner's texts into a to-do list
+**Title:** I built a DIY honey-do bot for a spare Mac mini: it turns your partner's texts into a to-do list
 
 **Body:**
 
