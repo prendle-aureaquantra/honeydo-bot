@@ -1,6 +1,6 @@
 # Reddit draft
 
-Post by hand from the AQ account once the code is public and has been run for real for a while. Read each subreddit's self-promotion rules first. r/selfhosted and r/macmini are worth checking. Attach a screenshot of the demo, never of real messages. Replace the [brackets].
+Post by hand from the AQ account once the code is public and has been run for real for a while. Read each subreddit's self-promotion rules first. r/selfhosted and r/macmini are worth checking. Attach a screenshot of the demo, never of real messages.
 
 **Title:** I built a DIY honey-do bot for a spare Mac mini: it turns my partner's texts into a to-do list
 
@@ -16,7 +16,7 @@ Disclosure: I run Aurea Quantra, a small data and AI consultancy. This is a free
 - **It isn't fully local.** The database stays on your Mac, but messages go to the Claude API to be sorted.
 - **Ask your partner first.** Half of those messages are theirs.
 
-There's a demo mode with made-up messages that needs no account or permissions: [repo link]
+There's a demo mode with made-up messages that needs no account or permissions: https://github.com/prendle-aureaquantra/honeydo-bot
 
 It's Python and SQLite with a plain web page. It reads the Messages database directly, so a macOS update could break it.
 
