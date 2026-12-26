@@ -106,3 +106,7 @@ To check real drafts on made-up messages (costs about 20 cents of API use):
 ```bash
 .venv/bin/python -m tests.live_drafts
 ```
+
+## License
+
+[MIT](LICENSE)
