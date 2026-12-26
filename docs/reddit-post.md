@@ -6,7 +6,7 @@ Post by hand from the AQ account once the code is public and has been run for re
 
 **Body:**
 
-Disclosure: I run Aurea Quantra, a small data and AI consultancy. This is a free side project, not a product.
+Disclosure: I run Aurea Quantra, a small data and AI consultancy. This is a free side project, not a product. I built it with Claude Code, which wrote most of the code.
 
 "Can you fix the gate?" gets lost in a text thread. So I made a bot that runs on a spare Mac, reads the texts and emails from one person (your partner), keeps a to-do list, and drafts a reply for you to approve.
 
