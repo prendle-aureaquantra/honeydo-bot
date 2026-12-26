@@ -18,6 +18,8 @@ Disclosure: I run Aurea Quantra, a small data and AI consultancy. This is a free
 
 There's a demo mode with made-up messages that needs no account or permissions: https://github.com/prendle-aureaquantra/honeydo-bot
 
+It's an early version: tested on made-up messages, not yet on a real inbox. I'm looking for a few people to try it.
+
 It's Python and SQLite with a plain web page. It reads the Messages database directly, so a macOS update could break it.
 
 What would you want it to handle next? And would your partner find this helpful, or grounds for a talk?
