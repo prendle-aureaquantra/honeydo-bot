@@ -6,6 +6,8 @@ By [Aurea Quantra](https://aureaquantra.com).
 
 > **Early version.** The automated tests pass, and the reply drafts were tried with real Claude calls on made-up messages. It has not yet been used with real texts or email, or as a background service on a Mac mini. Start with the demo, leave automatic replies off, and please open an issue if something breaks.
 
+![The demo page: made-up messages with suggested replies on the left, and a to-do list on the right](docs/demo.png)
+
 ## Try it in a minute
 
 The demo needs no account, no permissions and no network. All messages are made up and nothing is sent.
